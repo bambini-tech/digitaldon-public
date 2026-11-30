@@ -3,6 +3,14 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.11.0] - 2026-11-28
+
+- The card's liquidity figure is the pool's real side, the ETH, SOL or
+  stablecoin a seller is paid in, and the liquidity verdict is judged on it.
+  An estimated figure is marked "~". The card reads the pool with the most
+  real liquidity, and shows the pool total beside it as pool listings show
+  it.
+
 ## [1.10.3] - 2026-11-28
 
 - The holder map names known holders (ENS names, known funds and services,

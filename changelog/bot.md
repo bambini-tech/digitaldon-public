@@ -3,6 +3,28 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.164.0] - 2026-11-28
+
+- Liquidity now means the pool's real side: the dollar value of the ETH,
+  SOL or stablecoin a seller is actually paid in, not the token's own side
+  added to it. Balanced pools show about half the figure pool listings
+  show; pools that are mostly the token itself show far less.
+- The liquidity verdict on scan cards is judged on that real side, and a
+  pool with nothing on its real side is called critical.
+- `/v1/analyze` reports both: `liquidity_usd` (real side) and the new
+  `liquidity_total_usd` (both sides), plus `liquidity_estimated` when a
+  pool gave no usable split and the real side is an estimate (shown as
+  "~" on cards), `liquidity_quote_symbol` and a ready-made
+  `liquidity_label`.
+- Every liquidity figure reads like "$9.7K WETH · $21.9K pool": what
+  sellers can actually be paid in, then the pool total exactly as pool
+  listings show it, so the two can be matched.
+- A token's main pool, the one its card, chart and verdict are read from,
+  is now the pool with the most real liquidity, not the one whose listed
+  total is padded with the token itself.
+- DiDo's discovery board measures pools the same way, and lets smaller
+  pools in when their real side is solid.
+
 ## [2.163.0] - 2026-11-28
 
 - Holder maps on EVM chains name the holders the chain's explorer knows: an

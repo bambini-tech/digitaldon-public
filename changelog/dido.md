@@ -3,6 +3,21 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.100.0] - 2026-11-28
+
+- Liquidity in DiDo is the pool's real side: the ETH, SOL or stablecoin a
+  seller is paid in, not the token's own side added to it. An estimated
+  figure is marked "~".
+- A token's chart and figures come from its pool with the most real
+  liquidity, and liquidity reads like "$9.7K WETH · $21.9K pool": what
+  sellers can be paid in, then the pool total as pool listings show it.
+- The discovery board measures pools the same way and lets smaller pools in
+  when their real side is solid; "established" and "small" follow it.
+- The cards view now lists trending tokens too, running hot and what the
+  bot's groups are calling, under the picks and clearly apart from them:
+  ranked, with why each one is there, and no score or zone, since they are
+  not picks. Only tokens with a logo are shown there.
+
 ## [0.99.2] - 2026-11-28
 
 - The holder map names known holders (ENS names, known funds and services,

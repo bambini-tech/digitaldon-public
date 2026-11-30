@@ -3,6 +3,20 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.12.0] - 2026-11-28
+
+- Liquidity now shows the pool's real side: the ETH, SOL or stablecoin a
+  seller is paid in, not the token's own side added to it.
+- The liquidity verdict is judged on that real side; a pool with nothing on
+  it is called critical.
+- The holder map's "if this group sells" estimate uses the real side, so
+  it no longer understates the impact on lopsided pools.
+- A liquidity figure the analyzer had to estimate is marked "~".
+- Liquidity reads like "$9.7K WETH · $21.9K pool": what sellers can be paid
+  in, then the pool total exactly as pool listings show it.
+- A token's main pool is now the one with the most real liquidity, not the
+  one whose listed total is padded with the token itself.
+
 ## [2.11.0] - 2026-11-28
 
 - The holder map names the holders the chain's explorer knows (ENS names,

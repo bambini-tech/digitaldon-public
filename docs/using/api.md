@@ -94,7 +94,8 @@ over HTTP, so if you wanted a different one, re-request with an explicit `chain`
     "engine_version": "1.24.0",
     "token":    { "symbol": "BONK", "chain": "solana", "profile": { "key": "ESTABLISHED" },
                   "asset_class": "crypto", "underlying": null },
-    "market":   { "price_usd": 0.0000213, "liquidity_usd": 4200000, "txns_24h": { "buy_ratio": 0.58 } },
+    "market":   { "price_usd": 0.0000213, "liquidity_usd": 2100000, "liquidity_total_usd": 4200000,
+                  "txns_24h": { "buy_ratio": 0.58 } },
     "analysis": {
       "available": true,
       "score": 68,
@@ -115,6 +116,19 @@ Two version fields, and they move independently. **`schema_version`** is the
 shape of the document — parse against it. **`engine_version`** is the analysis
 contract that produced the numbers — cache against it. A scoring change bumps
 the second and leaves the first alone.
+
+**`liquidity_usd` is the pool's real side** (since engine 1.32.0): the dollar
+value of the quote asset in the token's main pool, the ETH, SOL or stablecoin
+a seller is actually paid in. The token's own side is not added to it. A
+balanced pool shows half of what a pool listing shows; a concentrated pool
+that holds mostly the token itself can show far less, and that is the point.
+`liquidity_total_usd` carries both sides added, for comparison. Where a pool
+reports no usable split of its two sides, `liquidity_usd` is half the total (a
+balanced pool's share) and `liquidity_estimated` is `true`.
+`liquidity_quote_symbol` names the quote token, and `liquidity_label` is the
+figure the cards print, e.g. `"$9.7K WETH · $21.9K pool"`. The
+liquidity-to-market-cap verdict in `onchain.liquidity` is read on the real
+side.
 
 ## Know what you're looking at
 

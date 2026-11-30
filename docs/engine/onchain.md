@@ -8,16 +8,32 @@ answers "is this thing even tradable".
 
 How much is actually in the pool, relative to what the token claims to be worth.
 
+**Liquidity means the pool's real side**: the dollar value of the ETH, SOL or
+stablecoin in the token's main pool, the asset a seller is actually paid in.
+The token's own side is never added to it. A balanced pool holds the two sides
+half and half, so its real side is half the figure a pool listing shows. A
+concentrated pool can hold almost nothing but the token itself, and then the
+listing's figure is a depth nobody can sell into. Every card, the Web Analyzer,
+the widget, DiDo and the API show this one number. It also decides which pool
+is a token's **main pool** (the one its price, chart and verdict come from):
+the pool with the deepest real side, never the one whose listed total is
+padded with the token itself.
+
 | Liq / MCap | Verdict | |
 |---|---|---|
-| ≥ 10% | very healthy | ✅ |
-| 5–10% | healthy | ✅ |
-| 2–5% | low | ⚠️ *price impact on large trades will be high* |
-| < 2% | **critical** | 🛑 *high rug / manipulation risk* |
+| ≥ 5% | very healthy | ✅ |
+| 2.5–5% | healthy | ✅ |
+| 1–2.5% | low | ⚠️ *price impact on large trades will be high* |
+| < 1% | **critical** | 🛑 *high rug / manipulation risk* |
+
+The steps are half what they were when liquidity counted both sides (10 / 5 /
+2%): the same bar, measured honestly. A balanced pool gets the verdict it got
+before; a pool that is mostly the token itself now gets the one it deserves. A
+pool whose real side is $0 reads 0% and **critical**, never "no data".
 
 This is the single most useful number on the card for anything small. A $2M
-market cap with $18K of liquidity means the market cap is a story, not a price
-you could realise.
+market cap with $9K of real liquidity means the market cap is a story, not a
+price you could realise.
 
 ## FDV vs market cap
 
