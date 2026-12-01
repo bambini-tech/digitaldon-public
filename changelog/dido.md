@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.101.0] - 2026-12-01
+
+- Sharing a dido.surf link now shows a preview card: DiDo's home, what it
+  is, and a button to open it.
+- The page title reads "DiDo - DigitalDon DeFi Platform".
+
 ## [0.100.0] - 2026-11-28
 
 - Liquidity in DiDo is the pool's real side: the ETH, SOL or stablecoin a

@@ -5,7 +5,7 @@
     "version": "2.0.0",
     "summary": "Machine-readable crypto token analysis \u2014 the engine behind @DigitalDonAnalyzeBot and analyzer.digitaldon.net.",
     "description": "Structured technical + on-chain analysis for a crypto token.\n\nThis is the same analysis engine behind the DigitalDon Telegram bot (`/don`) and\nthe Web Analyzer, exposed as JSON. All three run one implementation, so the same\ntoken at the same moment scores the same on every surface.\n\n**Depth** controls what is fetched. `basic` is chart + on-chain and costs two\nOHLCV requests. `holders` adds a wallet-cluster scan, `social` adds an X\ncredibility check on the token's linked account, `full` adds both -- each is\nslower and rate-limited harder, so ask for what you will read. The `depth` enum\nbelow is this deployment's live menu -- a depth whose feature is switched off is\nnot listed and cannot be bought -- so read the enum, not this prose.\n\n**Asset class is stated, never implied.** `data.token.asset_class` is `crypto` or\n`stock`, matched against a verified issuer registry rather than guessed from the\nchain. It matters most on Robinhood Chain, an Arbitrum Orbit L2 for tokenized\nequities: a token there is usually a share, not a meme. For one,\n`data.token.underlying` carries the ticker, the issuer, and whether the\nunderlying market is open right now. Holder depths are not sold for tokenized\nstocks -- their supply sits in custody wallets, which clustering would report as\ninsiders.\n\n**Partial results are normal.** A block that could not be produced comes back\n`null` with an entry in `data.warnings` explaining why, and the rest of the\nresponse is still valid. Only a request that could produce nothing at all fails.\n\n**No analysis is not an error.** A token too new to have candles returns 200\nwith `data.analysis.available = false`, `state` telling you whether it is a\nfresh launch or a dormant pool, and a populated `data.onchain` block -- which is\nthe useful read at that point anyway.\n\n**This endpoint is paid, per call, in USDC over\n[x402](https://github.com/x402-foundation/x402).** Call it without payment and\nyou get a 402 carrying the price and the accepted chains; sign and retry with a\n`PAYMENT-SIGNATURE` header. Payment is verified before the analysis runs and\nsettled only after it succeeds, so a failed scan costs you nothing.\n\n**You only pay for a complete answer.** If any block the depth promised comes\nback empty, the request is refused with `depth_undeliverable` and no funds move.\n\nA small number of free calls per day per IP is available at the cheapest depth,\nso you can see the output shape before wiring up a wallet. See `x-402` below for\nthe live price list.\n\nNumbers are advisory, not financial advice.",
-    "x-engine-version": "1.31.0",
+    "x-engine-version": "1.32.0",
     "contact": {
       "name": "DigitalDon",
       "url": "https://digitaldon.net",
@@ -233,7 +233,12 @@
                                     "type": "string"
                                   },
                                   "liquidity_usd": {
-                                    "type": "number"
+                                    "type": "number",
+                                    "description": "The pool's real side in USD: the quote asset (ETH, SOL, a stablecoin) a seller is paid in."
+                                  },
+                                  "liquidity_total_usd": {
+                                    "type": "number",
+                                    "description": "Both sides of the pool added, as pool listings show it."
                                   }
                                 }
                               }
@@ -390,7 +395,36 @@
                               "type": [
                                 "number",
                                 "null"
-                              ]
+                              ],
+                              "description": "The main pool's real side in USD: the quote asset (ETH, SOL, a stablecoin) a seller is paid in, not the token's own side. About half a balanced pool's total, less for a concentrated one."
+                            },
+                            "liquidity_total_usd": {
+                              "type": [
+                                "number",
+                                "null"
+                              ],
+                              "description": "Both sides of the main pool added, as pool listings show it."
+                            },
+                            "liquidity_quote_symbol": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "The quote token the real side is held in (WETH, SOL, USDC)."
+                            },
+                            "liquidity_label": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "The liquidity figure the cards print: the real side named by its quote token, then the pool total as pool listings show it, e.g. \"$9.7K WETH \u00b7 $21.9K pool\"."
+                            },
+                            "liquidity_estimated": {
+                              "type": [
+                                "boolean",
+                                "null"
+                              ],
+                              "description": "True when the pool reported no usable split of its two sides, so liquidity_usd is half the total, a balanced pool's share."
                             },
                             "volume_24h": {
                               "type": [
@@ -1205,8 +1239,8 @@
                       "detail": null,
                       "data": {
                         "schema_version": "2.0.0",
-                        "engine_version": "1.31.0",
-                        "generated_at": "2026-11-30T18:24:29Z",
+                        "engine_version": "1.32.0",
+                        "generated_at": "2026-12-01T12:35:16Z",
                         "request": {
                           "token": "EXMPL",
                           "chain": "auto",
@@ -1236,7 +1270,11 @@
                           "price_usd": 150.0,
                           "market_cap": 70000000.0,
                           "fdv": 72000000.0,
-                          "liquidity_usd": 5600000.0,
+                          "liquidity_usd": 2800000.0,
+                          "liquidity_total_usd": 5600000.0,
+                          "liquidity_estimated": false,
+                          "liquidity_quote_symbol": null,
+                          "liquidity_label": "$2.8M \u00b7 $5.6M pool",
                           "volume_24h": 5000000.0,
                           "volume_6h": 900000.0,
                           "vol_mcap_ratio": 0.07,
@@ -1345,7 +1383,7 @@
                             "risk": "low"
                           },
                           "liquidity": {
-                            "label": "Liq 8.0% of MCap -- healthy",
+                            "label": "Liq 4.0% of MCap -- healthy",
                             "risk": "healthy"
                           },
                           "vol_mcap_label": null,
@@ -1370,8 +1408,8 @@
                       "detail": null,
                       "data": {
                         "schema_version": "2.0.0",
-                        "engine_version": "1.31.0",
-                        "generated_at": "2026-11-30T18:24:29Z",
+                        "engine_version": "1.32.0",
+                        "generated_at": "2026-12-01T12:35:16Z",
                         "request": {
                           "token": "EXMPL",
                           "chain": "sol",
@@ -1401,7 +1439,11 @@
                           "price_usd": 150.0,
                           "market_cap": 70000000.0,
                           "fdv": 72000000.0,
-                          "liquidity_usd": 5600000.0,
+                          "liquidity_usd": 2800000.0,
+                          "liquidity_total_usd": 5600000.0,
+                          "liquidity_estimated": false,
+                          "liquidity_quote_symbol": null,
+                          "liquidity_label": "$2.8M \u00b7 $5.6M pool",
                           "volume_24h": 5000000.0,
                           "volume_6h": 900000.0,
                           "vol_mcap_ratio": 0.07,
@@ -1510,7 +1552,7 @@
                             "risk": "low"
                           },
                           "liquidity": {
-                            "label": "Liq 8.0% of MCap -- healthy",
+                            "label": "Liq 4.0% of MCap -- healthy",
                             "risk": "healthy"
                           },
                           "vol_mcap_label": null,
@@ -1567,8 +1609,8 @@
                       "detail": null,
                       "data": {
                         "schema_version": "2.0.0",
-                        "engine_version": "1.31.0",
-                        "generated_at": "2026-11-30T18:24:29Z",
+                        "engine_version": "1.32.0",
+                        "generated_at": "2026-12-01T12:35:16Z",
                         "request": {
                           "token": "NVDA",
                           "chain": "auto",
@@ -1580,7 +1622,8 @@
                               "symbol": "NVDAx",
                               "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
                               "pair_address": "PairAddr3",
-                              "liquidity_usd": 1813491.0
+                              "liquidity_usd": 906745.5,
+                              "liquidity_total_usd": 1813491.0
                             }
                           ]
                         },
@@ -1616,7 +1659,11 @@
                           "price_usd": 150.0,
                           "market_cap": 70000000.0,
                           "fdv": 72000000.0,
-                          "liquidity_usd": 5600000.0,
+                          "liquidity_usd": 2800000.0,
+                          "liquidity_total_usd": 5600000.0,
+                          "liquidity_estimated": false,
+                          "liquidity_quote_symbol": null,
+                          "liquidity_label": "$2.8M \u00b7 $5.6M pool",
                           "volume_24h": 5000000.0,
                           "volume_6h": 900000.0,
                           "vol_mcap_ratio": 0.07,
@@ -1725,7 +1772,7 @@
                             "risk": "low"
                           },
                           "liquidity": {
-                            "label": "Liq 8.0% of MCap -- healthy",
+                            "label": "Liq 4.0% of MCap -- healthy",
                             "risk": "healthy"
                           },
                           "vol_mcap_label": null,
@@ -2293,7 +2340,12 @@
                                     "type": "string"
                                   },
                                   "liquidity_usd": {
-                                    "type": "number"
+                                    "type": "number",
+                                    "description": "The pool's real side in USD: the quote asset (ETH, SOL, a stablecoin) a seller is paid in."
+                                  },
+                                  "liquidity_total_usd": {
+                                    "type": "number",
+                                    "description": "Both sides of the pool added, as pool listings show it."
                                   }
                                 }
                               }
@@ -2450,7 +2502,36 @@
                               "type": [
                                 "number",
                                 "null"
-                              ]
+                              ],
+                              "description": "The main pool's real side in USD: the quote asset (ETH, SOL, a stablecoin) a seller is paid in, not the token's own side. About half a balanced pool's total, less for a concentrated one."
+                            },
+                            "liquidity_total_usd": {
+                              "type": [
+                                "number",
+                                "null"
+                              ],
+                              "description": "Both sides of the main pool added, as pool listings show it."
+                            },
+                            "liquidity_quote_symbol": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "The quote token the real side is held in (WETH, SOL, USDC)."
+                            },
+                            "liquidity_label": {
+                              "type": [
+                                "string",
+                                "null"
+                              ],
+                              "description": "The liquidity figure the cards print: the real side named by its quote token, then the pool total as pool listings show it, e.g. \"$9.7K WETH \u00b7 $21.9K pool\"."
+                            },
+                            "liquidity_estimated": {
+                              "type": [
+                                "boolean",
+                                "null"
+                              ],
+                              "description": "True when the pool reported no usable split of its two sides, so liquidity_usd is half the total, a balanced pool's share."
                             },
                             "volume_24h": {
                               "type": [
@@ -3265,8 +3346,8 @@
                       "detail": null,
                       "data": {
                         "schema_version": "2.0.0",
-                        "engine_version": "1.31.0",
-                        "generated_at": "2026-11-30T18:24:29Z",
+                        "engine_version": "1.32.0",
+                        "generated_at": "2026-12-01T12:35:16Z",
                         "request": {
                           "token": "EXMPL",
                           "chain": "auto",
@@ -3296,7 +3377,11 @@
                           "price_usd": 150.0,
                           "market_cap": 70000000.0,
                           "fdv": 72000000.0,
-                          "liquidity_usd": 5600000.0,
+                          "liquidity_usd": 2800000.0,
+                          "liquidity_total_usd": 5600000.0,
+                          "liquidity_estimated": false,
+                          "liquidity_quote_symbol": null,
+                          "liquidity_label": "$2.8M \u00b7 $5.6M pool",
                           "volume_24h": 5000000.0,
                           "volume_6h": 900000.0,
                           "vol_mcap_ratio": 0.07,
@@ -3405,7 +3490,7 @@
                             "risk": "low"
                           },
                           "liquidity": {
-                            "label": "Liq 8.0% of MCap -- healthy",
+                            "label": "Liq 4.0% of MCap -- healthy",
                             "risk": "healthy"
                           },
                           "vol_mcap_label": null,
@@ -3430,8 +3515,8 @@
                       "detail": null,
                       "data": {
                         "schema_version": "2.0.0",
-                        "engine_version": "1.31.0",
-                        "generated_at": "2026-11-30T18:24:29Z",
+                        "engine_version": "1.32.0",
+                        "generated_at": "2026-12-01T12:35:16Z",
                         "request": {
                           "token": "EXMPL",
                           "chain": "sol",
@@ -3461,7 +3546,11 @@
                           "price_usd": 150.0,
                           "market_cap": 70000000.0,
                           "fdv": 72000000.0,
-                          "liquidity_usd": 5600000.0,
+                          "liquidity_usd": 2800000.0,
+                          "liquidity_total_usd": 5600000.0,
+                          "liquidity_estimated": false,
+                          "liquidity_quote_symbol": null,
+                          "liquidity_label": "$2.8M \u00b7 $5.6M pool",
                           "volume_24h": 5000000.0,
                           "volume_6h": 900000.0,
                           "vol_mcap_ratio": 0.07,
@@ -3570,7 +3659,7 @@
                             "risk": "low"
                           },
                           "liquidity": {
-                            "label": "Liq 8.0% of MCap -- healthy",
+                            "label": "Liq 4.0% of MCap -- healthy",
                             "risk": "healthy"
                           },
                           "vol_mcap_label": null,
@@ -3627,8 +3716,8 @@
                       "detail": null,
                       "data": {
                         "schema_version": "2.0.0",
-                        "engine_version": "1.31.0",
-                        "generated_at": "2026-11-30T18:24:29Z",
+                        "engine_version": "1.32.0",
+                        "generated_at": "2026-12-01T12:35:16Z",
                         "request": {
                           "token": "NVDA",
                           "chain": "auto",
@@ -3640,7 +3729,8 @@
                               "symbol": "NVDAx",
                               "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
                               "pair_address": "PairAddr3",
-                              "liquidity_usd": 1813491.0
+                              "liquidity_usd": 906745.5,
+                              "liquidity_total_usd": 1813491.0
                             }
                           ]
                         },
@@ -3676,7 +3766,11 @@
                           "price_usd": 150.0,
                           "market_cap": 70000000.0,
                           "fdv": 72000000.0,
-                          "liquidity_usd": 5600000.0,
+                          "liquidity_usd": 2800000.0,
+                          "liquidity_total_usd": 5600000.0,
+                          "liquidity_estimated": false,
+                          "liquidity_quote_symbol": null,
+                          "liquidity_label": "$2.8M \u00b7 $5.6M pool",
                           "volume_24h": 5000000.0,
                           "volume_6h": 900000.0,
                           "vol_mcap_ratio": 0.07,
@@ -3785,7 +3879,7 @@
                             "risk": "low"
                           },
                           "liquidity": {
-                            "label": "Liq 8.0% of MCap -- healthy",
+                            "label": "Liq 4.0% of MCap -- healthy",
                             "risk": "healthy"
                           },
                           "vol_mcap_label": null,
