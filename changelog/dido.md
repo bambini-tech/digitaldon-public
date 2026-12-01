@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.101.1] - 2026-12-01
+
+- Shared dido.surf links show their preview card on X again.
+
 ## [0.101.0] - 2026-12-01
 
 - Sharing a dido.surf link now shows a preview card: DiDo's home, what it
