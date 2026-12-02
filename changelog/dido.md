@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.101.2] - 2026-12-01
+
+- The discovery board's "next read" note shows how often the board refreshes
+  (now every 90 minutes).
+
 ## [0.101.1] - 2026-12-01
 
 - Shared dido.surf links show their preview card on X again.

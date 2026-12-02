@@ -3,6 +3,13 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.165.0] - 2026-12-01
+
+- Busy days no longer slow down people's scans: the bot's own background
+  channels now give way to people on the paid market-data lane.
+- DiDo's discovery board refreshes every 90 minutes instead of every two
+  hours.
+
 ## [2.164.0] - 2026-11-28
 
 - Liquidity now means the pool's real side: the dollar value of the ETH,
