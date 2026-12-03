@@ -3,6 +3,10 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.3.4] - 2026-12-03
+
+- Fixed the builder-verification file, which did not load on digitaldon.net.
+
 ## [2.3.3] - 2026-12-03
 
 - Fixed the builder-verification file, which did not load on digitaldon.net.
