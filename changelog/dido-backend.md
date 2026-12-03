@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.35.0] - 2026-12-03
+
+- DiDo moved to a partner's current interface ahead of the old one's
+  retirement. Nothing changes in what you see or how a trade is checked.
+
 ## [0.34.0] - 2026-11-28
 
 - DiDo's holder beta is now open from 5,000,000 $DON, added up over up to
