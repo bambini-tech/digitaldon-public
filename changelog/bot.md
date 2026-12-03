@@ -3,6 +3,13 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.166.0] - 2026-12-03
+
+- Faster holder maps for EVM tokens when many people are mapping at once:
+  EVM maps no longer wait behind Solana ones.
+- Holder maps for the EVM tokens on DiDo's discovery board are prepared
+  ahead of time, so they open at once instead of building while you wait.
+
 ## [2.165.0] - 2026-12-01
 
 - Busy days no longer slow down people's scans: the bot's own background
