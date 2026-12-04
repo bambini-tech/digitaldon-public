@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.101.4] - 2026-12-04
+
+- The WalletConnect window looks right again.
+
 ## [0.101.3] - 2026-12-04
 
 - Before your wallet is asked to sign your holder proof, DiDo checks that

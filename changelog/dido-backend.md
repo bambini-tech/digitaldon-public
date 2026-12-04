@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.37.0] - 2026-12-04
+
+- Trades in DiDo no longer have a maximum amount, on one network or across
+  networks, and there is no daily cross-chain limit.
+
 ## [0.36.0] - 2026-12-04
 
 - A holder pass the team withdraws now stays withdrawn, and stops opening
