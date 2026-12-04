@@ -3,6 +3,12 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.11.1] - 2026-12-04
+
+- Usage stats for partner sites are sturdier: odd host names no longer
+  break them, and with a partner list set, only those sites are counted by
+  name.
+
 ## [1.11.0] - 2026-11-28
 
 - The card's liquidity figure is the pool's real side, the ETH, SOL or

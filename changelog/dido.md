@@ -3,6 +3,15 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.101.3] - 2026-12-04
+
+- Before your wallet is asked to sign your holder proof, DiDo checks that
+  the text is exactly its own, and refuses anything else.
+- A holder pass the team withdraws stops opening DiDo straight away.
+- Trading across networks asks the wallet that pays to sign in once, so
+  only you can start a cross-chain trade from it.
+- Pages opened from a token link load correctly on every path.
+
 ## [0.101.2] - 2026-12-01
 
 - The discovery board's "next read" note shows how often the board refreshes

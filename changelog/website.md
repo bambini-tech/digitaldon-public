@@ -3,6 +3,10 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.3.6] - 2026-12-04
+
+- The site now serves only its own pages, not internal project files.
+
 ## [2.3.5] - 2026-12-04
 
 - Internal cleanup only; the page looks and works the same.

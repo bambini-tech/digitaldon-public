@@ -3,6 +3,17 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.36.0] - 2026-12-04
+
+- A holder pass the team withdraws now stays withdrawn, and stops opening
+  DiDo straight away.
+- Signing someone else's phone link no longer pauses your own pass: their
+  screen shows up on your pass card, where you can remove it.
+- A stake moved on to another wallet no longer keeps the pass it backed
+  open for two days.
+- Trading across networks needs the wallet that pays to be signed in, so
+  only its owner can start a cross-chain trade or use its daily limit.
+
 ## [0.35.0] - 2026-12-03
 
 - DiDo moved to a partner's current interface ahead of the old one's
