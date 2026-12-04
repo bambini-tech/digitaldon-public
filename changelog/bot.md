@@ -3,6 +3,11 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.166.1] - 2026-12-04
+
+- Tokens bought through DiDo show their entry price and PnL in wallet scans
+  again; since late November they had read "entry unknown".
+
 ## [2.166.0] - 2026-12-03
 
 - Faster holder maps for EVM tokens when many people are mapping at once:
