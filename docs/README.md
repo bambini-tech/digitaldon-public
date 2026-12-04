@@ -11,13 +11,12 @@ you'd take profit, and what's wrong with it.
 No dashboards to configure. No 14 indicators to interpret yourself. One input,
 one card.
 
-There are four ways to use it:
+There are three ways to use it:
 
 | | What it is | Where |
 |---|---|---|
 | 🤖 **Telegram bot** | `/don <token>` in a DM or in your group | [@DigitalDonAnalyzeBot](https://t.me/DigitalDonAnalyzeBot) |
 | 🌐 **Web Analyzer** | Same thing in a browser, nothing to install | [analyzer.digitaldon.net](https://analyzer.digitaldon.net) |
-| 𝕏 **X bot** | Tag it under a call with the contract, get a card back | [@DigitalDon_Scan](https://x.com/DigitalDon_Scan) |
 | 🧩 **Widget** | The card embedded on someone else's site, one script tag | [The Widget](using/widget.md) |
 
 The project's home page — what DigitalDon is, in one screen — is
@@ -52,7 +51,6 @@ And in a group, on top of all that:
 ## Where to go next
 
 * **Never used it?** → [Quickstart](start/quickstart.md)
-* **Want it under a call on X?** → [The X bot](using/x-bot.md)
 * **Setting it up properly?** → [Setting it up](using/setup.md)
 * **Want every command?** → [Command reference](using/commands.md)
 * **Got a card and want to read it properly?** → [Reading the analysis card](using/analysis-card.md)

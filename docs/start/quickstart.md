@@ -47,22 +47,6 @@ https://analyzer.digitaldon.net/?q=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
 
 Handy for pasting a pre-loaded analysis into a chat.
 
-## On X
-
-Tag [**@DigitalDon_Scan**](https://x.com/DigitalDon_Scan) in a post with a
-contract address and it replies with a scan card. It is most useful as a reply
-under someone else's call — the thread gets an independent read on the token
-without leaving it:
-
-```
-looks dope, let's check for a good entry.. @DigitalDon_Scan 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU
-```
-
-Write whatever you like around the tag; the bot finds its handle and the
-contract and ignores the rest. No contract in the post, no card.
-
-Details: [The X bot](../using/x-bot.md).
-
 ## In a group
 
 Add the bot to a Telegram group and it introduces itself with a setup card — a
@@ -79,8 +63,6 @@ Walkthrough: [Setting it up](../using/setup.md).
 ## What now
 
 * [digitaldon.net](https://digitaldon.net) — the project's home page
-* [The X bot](../using/x-bot.md) — tagging it under a call, and what it will
-  and won't answer
 * [Command reference](../using/commands.md) — everything you can type
 * [Reading the analysis card](../using/analysis-card.md) — the card is dense on
   purpose; this walks through every line of it

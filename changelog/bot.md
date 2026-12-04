@@ -3,6 +3,12 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.167.0] - 2026-12-04
+
+- The X reply bot is retired: tagging the account on X no longer answers
+  with a scan card. Telegram, the Web Analyzer and the widget are unchanged.
+- The usage statistics no longer list X as a separate source.
+
 ## [2.166.1] - 2026-12-04
 
 - Tokens bought through DiDo show their entry price and PnL in wallet scans

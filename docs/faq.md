@@ -17,13 +17,6 @@ Yes, and not approximately. The two surfaces are checked against each other
 automatically before any change to the analysis is allowed to ship — the score
 has to match exactly. If they ever drift, the change doesn't merge.
 
-### Does the X bot give the same score?
-
-Yes — it is the same code. [@DigitalDon_Scan](https://x.com/DigitalDon_Scan)
-runs the bot's own analysis engine, so a token scanned on X and in Telegram in
-the same minute returns the identical computed result. Only the card layout
-differs, because it has to be readable in a timeline.
-
 ### Why does this token score 50 with no signals?
 
 Because 50 is *no opinion*, not *bad*. The score normalises "everything neutral"

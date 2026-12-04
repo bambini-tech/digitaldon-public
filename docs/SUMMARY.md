@@ -26,7 +26,6 @@
 
 ## On X
 
-* [The X bot](using/x-bot.md)
 
 ## In the browser
 

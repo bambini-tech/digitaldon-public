@@ -59,9 +59,8 @@ behind the numbers are the product, and they stay in the product.
 **One analysis, every surface.** Telegram and the browser don't run "similar"
 logic — they produce the same numbers for the same token, and that's verified
 automatically before any change to the analysis is allowed to ship. A tool whose
-entire output is a verdict cannot afford two verdicts. The X bot doesn't add a
-third implementation: it calls the same engine the Telegram bot does, and only
-draws the result differently.
+entire output is a verdict cannot afford two verdicts. The widget doesn't add a
+third implementation: it runs the Web Analyzer's own engine, unchanged.
 
 **Missing data is stated, never invented.** Every signal has a minimum amount of
 history it needs to mean anything. If it isn't there, the signal is dropped from

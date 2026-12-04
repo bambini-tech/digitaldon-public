@@ -1,8 +1,8 @@
 {
   "components": {
     "bot": {
-      "version": "2.166.1",
-      "tag": "bot/v2.166.1",
+      "version": "2.167.0",
+      "tag": "bot/v2.167.0",
       "changelog": "changelog/bot.md"
     },
     "webapp": {
@@ -11,8 +11,8 @@
       "changelog": "changelog/webapp.md"
     },
     "website": {
-      "version": "2.3.4",
-      "tag": "site/v2.3.4",
+      "version": "2.3.5",
+      "tag": "site/v2.3.5",
       "changelog": "changelog/website.md"
     },
     "widget": {
