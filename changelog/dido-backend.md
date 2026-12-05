@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.38.0] - 2026-12-05
+
+- Groundwork for DiDo on Android: signing in from the app. Nothing changes
+  on the web.
+
 ## [0.37.0] - 2026-12-04
 
 - Trades in DiDo no longer have a maximum amount, on one network or across
