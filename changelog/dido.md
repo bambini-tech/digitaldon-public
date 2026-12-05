@@ -3,6 +3,15 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.102.0] - 2026-12-05
+
+- The picks on DiDo's home light up the moment the field appears, instead of
+  sitting dimmed for a minute.
+- Hovering the field is steady: no more flicker or magnifier cursor. Click
+  the ground to close a card, double-click or double-tap to look closer.
+- On phones: tap a bubble for its card (tap again to open it), double-tap
+  to zoom, pinch to zoom, and the card no longer covers the bubble.
+
 ## [0.101.4] - 2026-12-04
 
 - The WalletConnect window looks right again.

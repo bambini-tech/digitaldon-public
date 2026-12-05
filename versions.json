@@ -21,8 +21,8 @@
       "changelog": "changelog/widget.md"
     },
     "dido": {
-      "version": "0.101.4",
-      "tag": "dido/v0.101.4",
+      "version": "0.102.0",
+      "tag": "dido/v0.102.0",
       "changelog": "changelog/dido.md"
     },
     "dido-backend": {
