@@ -26,8 +26,8 @@
       "changelog": "changelog/dido.md"
     },
     "dido-backend": {
-      "version": "0.38.0",
-      "tag": "dido-backend/v0.38.0",
+      "version": "0.39.0",
+      "tag": "dido-backend/v0.39.0",
       "changelog": "changelog/dido-backend.md"
     }
   },

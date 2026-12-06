@@ -3,6 +3,12 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.39.0] - 2026-12-06
+
+- DiDo on Android reads its prices, candles, trades and top holders through
+  DiDo's own server, on a market-data plan of its own, so the app stays fast
+  when many people open the same token. Nothing changes on the web.
+
 ## [0.38.0] - 2026-12-05
 
 - Groundwork for DiDo on Android: signing in from the app. Nothing changes
