@@ -3,6 +3,10 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.40.0] - 2026-12-07
+
+- DiDo can now serve many more trade quotes at the same time.
+
 ## [0.39.0] - 2026-12-06
 
 - DiDo on Android reads its prices, candles, trades and top holders through
