@@ -3,6 +3,13 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.102.1] - 2026-12-07
+
+- A beta test link opened from another website now asks before it changes
+  anything in your browser.
+- Signing in a phone by code checks the phone's name before your wallet is
+  asked to sign.
+
 ## [0.102.0] - 2026-12-05
 
 - The picks on DiDo's home light up the moment the field appears, instead of

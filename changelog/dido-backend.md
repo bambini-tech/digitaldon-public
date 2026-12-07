@@ -3,6 +3,13 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.41.0] - 2026-12-07
+
+- A device that joined a holder pass with a code can use the pass but no
+  longer change it; it can leave it, and signs in fully with a wallet on it.
+- A pass that drops under the holding line in its first day is paused at
+  once.
+
 ## [0.40.0] - 2026-12-07
 
 - DiDo can now serve many more trade quotes at the same time.

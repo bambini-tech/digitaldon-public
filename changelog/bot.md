@@ -3,6 +3,10 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.167.2] - 2026-12-07
+
+- The entry board names a token by its pool's own symbol.
+
 ## [2.167.1] - 2026-12-04
 
 - Token names in the scan card are shown as plain text, always.

@@ -3,6 +3,10 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.12.2] - 2026-12-07
+
+- Internal hardening of how the analyzer is served.
+
 ## [2.12.1] - 2026-12-04
 
 - The analyzer's site now serves only the app itself, not internal project files.

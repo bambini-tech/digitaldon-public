@@ -1,33 +1,33 @@
 {
   "components": {
     "bot": {
-      "version": "2.167.1",
-      "tag": "bot/v2.167.1",
+      "version": "2.167.2",
+      "tag": "bot/v2.167.2",
       "changelog": "changelog/bot.md"
     },
     "webapp": {
-      "version": "2.12.1",
-      "tag": "webapp/v2.12.1",
+      "version": "2.12.2",
+      "tag": "webapp/v2.12.2",
       "changelog": "changelog/webapp.md"
     },
     "website": {
-      "version": "2.3.6",
-      "tag": "site/v2.3.6",
+      "version": "2.3.7",
+      "tag": "site/v2.3.7",
       "changelog": "changelog/website.md"
     },
     "widget": {
-      "version": "1.11.1",
-      "tag": "widget/v1.11.1",
+      "version": "1.11.2",
+      "tag": "widget/v1.11.2",
       "changelog": "changelog/widget.md"
     },
     "dido": {
-      "version": "0.102.0",
-      "tag": "dido/v0.102.0",
+      "version": "0.102.1",
+      "tag": "dido/v0.102.1",
       "changelog": "changelog/dido.md"
     },
     "dido-backend": {
-      "version": "0.40.0",
-      "tag": "dido-backend/v0.40.0",
+      "version": "0.41.0",
+      "tag": "dido-backend/v0.41.0",
       "changelog": "changelog/dido-backend.md"
     }
   },
