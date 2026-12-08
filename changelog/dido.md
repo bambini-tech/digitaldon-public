@@ -3,6 +3,15 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.102.2] - 2026-12-07
+
+- Cross-chain buys typed in a coin now use the coin you pay with everywhere:
+  choosing ETH to buy a Solana token shows, suggests and buys in ETH.
+- Switching what pays keeps the same dollar value instead of reusing the
+  figure in another coin.
+- A cross-chain price that drifts for a moment is checked again on its own
+  before the sheet says no.
+
 ## [0.102.1] - 2026-12-07
 
 - A beta test link opened from another website now asks before it changes
