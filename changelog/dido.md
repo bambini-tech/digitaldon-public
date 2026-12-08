@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.103.0] - 2026-12-08
+
+- DiDo can now be found through search engines once it opens to everyone.
+- A shared dido.surf link's preview no longer mentions the holder beta.
+
 ## [0.102.4] - 2026-12-08
 
 - Internal changes only.
