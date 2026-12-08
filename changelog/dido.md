@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.102.3] - 2026-12-08
+
+- A wallet opened from the holder map always lists its holding of the token
+  you came from, even in wallets that hold thousands of tokens.
+- Refreshing a combined EVM + Solana wallet keeps both halves.
+
 ## [0.102.2] - 2026-12-07
 
 - Cross-chain buys typed in a coin now use the coin you pay with everywhere:

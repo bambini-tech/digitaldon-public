@@ -3,6 +3,11 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.168.0] - 2026-12-08
+
+- A wallet opened from a token's holder map always shows its holding of
+  that token, even in wallets that hold thousands of tokens.
+
 ## [2.167.2] - 2026-12-07
 
 - The entry board names a token by its pool's own symbol.
