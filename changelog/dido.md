@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.102.4] - 2026-12-08
+
+- Internal changes only.
+
 ## [0.102.3] - 2026-12-08
 
 - A wallet opened from the holder map always lists its holding of the token

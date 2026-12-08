@@ -3,6 +3,11 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.13.0] - 2026-12-08
+
+- The holder map can now be pointed at one wallet by an app that embeds it,
+  showing it with its group and connections.
+
 ## [2.12.2] - 2026-12-07
 
 - Internal hardening of how the analyzer is served.

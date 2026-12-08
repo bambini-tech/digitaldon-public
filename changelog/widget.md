@@ -3,6 +3,10 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.11.3] - 2026-12-08
+
+- Internal changes only.
+
 ## [1.11.2] - 2026-12-07
 
 - Usage counts per website hold up better against made-up site names.
