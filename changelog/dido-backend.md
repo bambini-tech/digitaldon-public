@@ -3,6 +3,12 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.42.1] - 2026-12-09
+
+- A Phantom sale that cannot go through now says why: a price move or a slow
+  signature reads as "nothing moved, try again", not as the wallet's safety
+  check.
+
 ## [0.42.0] - 2026-12-09
 
 - Selling or buying on Solana with Phantom works again when Phantom adds
