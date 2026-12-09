@@ -3,6 +3,11 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.13.1] - 2026-12-09
+
+- Pinch-zooming the holder map on a phone or trackpad is smooth and
+  precise: the map follows your fingers instead of racing ahead of them.
+
 ## [2.13.0] - 2026-12-08
 
 - The holder map can now be pointed at one wallet by an app that embeds it,

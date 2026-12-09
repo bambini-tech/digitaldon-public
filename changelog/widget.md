@@ -3,6 +3,10 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.11.4] - 2026-12-09
+
+- Pinch-zooming the holder map on a phone is smooth and precise.
+
 ## [1.11.3] - 2026-12-08
 
 - Internal changes only.
