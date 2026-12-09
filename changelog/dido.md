@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.103.1] - 2026-12-09
+
+- Trading on Solana with Phantom works again when Phantom adds its own
+  safety checks to a trade.
+
 ## [0.103.0] - 2026-12-08
 
 - DiDo can now be found through search engines once it opens to everyone.

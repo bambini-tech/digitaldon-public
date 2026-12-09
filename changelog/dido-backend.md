@@ -3,6 +3,12 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.42.0] - 2026-12-09
+
+- Selling or buying on Solana with Phantom works again when Phantom adds
+  its own safety checks to the transaction. DiDo still checks that the trade
+  itself is unchanged before sending it.
+
 ## [0.41.0] - 2026-12-07
 
 - A device that joined a holder pass with a code can use the pass but no
