@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.103.3] - 2026-12-09
+
+- The trading terms and the trade window no longer mention a beta.
+- An old DiDo pass or invite link now opens DiDo itself.
+
 ## [0.103.2] - 2026-12-09
 
 - Pinch-zooming the holder map on a phone is smooth and precise.
