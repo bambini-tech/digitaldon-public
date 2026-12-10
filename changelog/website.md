@@ -3,6 +3,11 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.3.9] - 2026-12-10
+
+- digitaldon.net can no longer be shown inside another site's frame, and
+  browsers keep to HTTPS for it.
+
 ## [2.3.8] - 2026-12-09
 
 - The link hub's DiDo card no longer mentions the holder beta.

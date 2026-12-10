@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.43.1] - 2026-12-10
+
+- Trade monitoring is more precise: trades that were never really sent no
+  longer count as failures of a trading route.
+
 ## [0.43.0] - 2026-12-09
 
 - DiDo Mobile's wallet reads can show realized as well as unrealized profit

@@ -3,6 +3,11 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.169.1] - 2026-12-10
+
+- NFT pictures in wallet scans load more reliably under load, and a broken
+  or hostile image can no longer slow the bot down.
+
 ## [2.169.0] - 2026-12-08
 
 - Holder maps for the Solana tokens on DiDo's discovery board are now
