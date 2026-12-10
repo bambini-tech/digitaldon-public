@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.103.4] - 2026-12-10
+
+- A wallet's realised profit or loss now shows in green or red, like the rest of its PnL.
+
 ## [0.103.3] - 2026-12-09
 
 - The trading terms and the trade window no longer mention a beta.
