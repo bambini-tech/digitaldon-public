@@ -34,8 +34,6 @@
 ## For developers
 
 * [The Widget](using/widget.md)
-* [The Analysis API](using/api.md)
-* [The MCP Server](using/mcp.md)
 
 ## How the analysis works
 

@@ -82,6 +82,5 @@ target zones — is computed exactly as it is for any other token.
 
 Wherever those adjustments apply, the card says so: the Telegram card, the Web
 Analyzer, the embeddable widget and the scan image all carry an **our token ·
-house view** badge next to the score, and the API returns the same thing as
-data (`analysis.native`). The number is ours to lean on; hiding that we lean on
+house view** badge next to the score. The number is ours to lean on; hiding that we lean on
 it is not.

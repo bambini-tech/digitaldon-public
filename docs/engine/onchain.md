@@ -14,7 +14,7 @@ The token's own side is never added to it. A balanced pool holds the two sides
 half and half, so its real side is half the figure a pool listing shows. A
 concentrated pool can hold almost nothing but the token itself, and then the
 listing's figure is a depth nobody can sell into. Every card, the Web Analyzer,
-the widget, DiDo and the API show this one number. It also decides which pool
+the widget and DiDo show this one number. It also decides which pool
 is a token's **main pool** (the one its price, chart and verdict come from):
 the pool with the deepest real side, never the one whose listed total is
 padded with the token itself.
