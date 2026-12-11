@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.104.0] - 2026-12-11
+
+- On a phone, a scanned token now opens on its holder map, with the chart as a sheet at the bottom: tap or pull it up for half or the whole screen, tap the map to lower it.
+
 ## [0.103.4] - 2026-12-10
 
 - A wallet's realised profit or loss now shows in green or red, like the rest of its PnL.
