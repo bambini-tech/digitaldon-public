@@ -8,7 +8,6 @@ A score out of 100, where to buy, where to take profit, and who really holds it,
   <a href="https://analyzer.digitaldon.net"><img alt="Web Analyzer" src="https://img.shields.io/badge/Web%20Analyzer-analyzer.digitaldon.net-111111?style=flat-square"></a>
   <a href="https://t.me/DigitalDonAnalyzeBot"><img alt="Telegram bot" src="https://img.shields.io/badge/Telegram-@DigitalDonAnalyzeBot-111111?style=flat-square&logo=telegram&logoColor=white"></a>
   <img alt="Engine version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbambini-tech%2Fdigitaldon-public%2Fmain%2Fversions.json&query=%24.engine_version&label=engine&color=111111&style=flat-square">
-  <img alt="API schema version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbambini-tech%2Fdigitaldon-public%2Fmain%2Fversions.json&query=%24.api_schema_version&label=API%20schema&color=111111&style=flat-square">
   <a href="https://github.com/bambini-tech/digitaldon-public/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/bambini-tech/digitaldon-public?label=latest%20release&color=111111&style=flat-square"></a>
 </p>
 
@@ -37,8 +36,8 @@ wallets are connected.
 
 No dashboards to configure and no fourteen indicators to interpret yourself:
 one input, one answer. And it is the **same analysis everywhere** we ship it.
-The same token at the same moment scores the same in the Telegram bot, the web
-apps, the widget, the JSON API and the MCP server. That is checked
+The same token at the same moment scores the same in the Telegram bot, DiDo, the
+Web Analyzer and the widget. That is checked
 automatically before any change goes out.
 
 ## About this repository
@@ -52,7 +51,7 @@ nothing here needs the private code to be used.
 | If you want to | Go to |
 |---|---|
 | Try a product | [The products](#the-products) |
-| Add the analysis to your website, backend or AI agent | [Build with DigitalDon](#build-with-digitaldon) |
+| Put the analysis on your own website | [Add it to your site](#add-it-to-your-site) |
 | Understand how a score is made | [How the analysis works](#how-the-analysis-works) |
 | See what changed in a release | [`changelog/`](changelog/) and [Releases](https://github.com/bambini-tech/digitaldon-public/releases) |
 | Point a coding assistant at us | [`AGENTS.md`](AGENTS.md) and [`llms.txt`](llms.txt) |
@@ -67,8 +66,7 @@ nothing here needs the private code to be used.
 | **Web Analyzer** | The full analysis in a browser: nothing to install, no account, no wallet connect | [analyzer.digitaldon.net](https://analyzer.digitaldon.net) |
 | **Telegram bot** | `/don <token>` in a DM or in your group, with auto-scan, PNL cards and a caller leaderboard | [@DigitalDonAnalyzeBot](https://t.me/DigitalDonAnalyzeBot) |
 | **Widget** | The analysis card or the holder map on your own site, with one script tag | [`docs/using/widget.md`](docs/using/widget.md) |
-| **REST API** | The analysis as JSON, paid per call in USDC over x402 | [`docs/using/api.md`](docs/using/api.md) |
-| **MCP server** | A tool an AI agent can call on its own | [`docs/using/mcp.md`](docs/using/mcp.md) |
+
 
 ## DiDo, the trading surface
 
@@ -113,19 +111,12 @@ is the native Android app for the Solana Seeker.
 </p>
 <p align="center"><sub>Left: the home. Right: a scanned token opens on its holder map, with the chart as a sheet you pull up.</sub></p>
 
-## Build with DigitalDon
+## Add it to your site
 
-The same analysis is available to your own software in three ways.
-
-| You want to | Use | Start here |
-|---|---|---|
-| Show the analysis or the holder map on your website | **Widget**: one script tag, free, no key | [`docs/using/widget.md`](docs/using/widget.md) · [examples](examples/widget/) |
-| Pull the analysis as JSON from your backend | **REST API**: pay per call in USDC over x402, no account | [`docs/using/api.md`](docs/using/api.md) · [`api/openapi.json`](api/openapi.json) · [examples](examples/api/) |
-| Let an AI agent call it on its own | **MCP server** at `https://api.digitaldon.net/mcp` | [`docs/using/mcp.md`](docs/using/mcp.md) · [examples](examples/mcp/) |
-
-**Widget.** Paste one script tag and the card runs on load. It is free, needs
-no key and has no rate limit on embedding. It runs in a sandboxed iframe on our
-origin, reads nothing from your page and sets no cookies.
+The **widget** puts the analysis card or the holder map on your own website. Paste
+one script tag and the card runs on load. It is free, needs no key and has no rate
+limit on embedding. It runs in a sandboxed iframe on our origin, reads nothing from
+your page and sets no cookies.
 
 ```html
 <script async src="https://widget.digitaldon.net/embed.js"
@@ -134,36 +125,11 @@ origin, reads nothing from your page and sets no cookies.
         data-theme="dark"></script>
 ```
 
-See it live at [widget.digitaldon.net/demo](https://widget.digitaldon.net/demo).
-
-**REST API.** There is no account and no API key. A call is paid in USDC on Base
-or Solana over [x402](https://github.com/x402-foundation/x402), and the first
-`basic` call per IP per UTC day is free so you can see a real response first.
-You only pay for a complete answer.
-
-```bash
-curl -X POST https://api.digitaldon.net/v1/analyze \
-  -H 'Content-Type: application/json' \
-  -d '{"token": "BONK", "chain": "auto", "depth": "basic"}'
-```
-
-**MCP server.** Register `https://api.digitaldon.net/mcp` once and your agent
-decides when to analyze a token. It is stateless, has two tools
-(`analyze_token` and the free `get_pricing`), and the payment happens inside the
-tool call. The server is also listed in the MCP registry as
-[`net.digitaldon/analysis`](server.json).
+See it live at [widget.digitaldon.net/demo](https://widget.digitaldon.net/demo), read the
+[widget guide](docs/using/widget.md) and copy a working page from [`examples/widget/`](examples/widget/).
 
 **Building with a coding assistant?** Point it at this repository and tell it to
-read [`AGENTS.md`](AGENTS.md) first. That file holds the endpoints, rules and
-pitfalls in one place, and [`llms.txt`](llms.txt) is the short index.
-
-| Endpoint | URL |
-|---|---|
-| Widget loader | `https://widget.digitaldon.net/embed.js` |
-| Analysis API | `https://api.digitaldon.net/v1/analyze` |
-| API contract (OpenAPI 3.1) | `https://api.digitaldon.net/v1/openapi.json` (snapshot: [`api/openapi.json`](api/openapi.json)) |
-| MCP server | `https://api.digitaldon.net/mcp` |
-| Health | `https://api.digitaldon.net/health` |
+read [`AGENTS.md`](AGENTS.md) first. [`llms.txt`](llms.txt) is the short index.
 
 ## Supported chains
 
@@ -208,11 +174,9 @@ Every part is documented: [how the score works](docs/engine/score.md) ·
 AGENTS.md          integration guide for developers and coding models
 llms.txt           short index of this repository for language models
 docs/              the full user documentation (also at digitaldon.gitbook.io)
-examples/          copy-paste integrations: widget, API, MCP
-api/openapi.json   the live API contract, refreshed from production
+examples/          copy-paste widget integrations
 changelog/         one changelog per component, same versions as our releases
 versions.json      the current version of every component
-server.json        our MCP registry entry
 ```
 
 ## Versions and releases
@@ -224,23 +188,22 @@ GitHub Release in this repository. The current version of each is always in
 
 | Component | Changelog | Tags |
 |---|---|---|
-| Telegram bot and API | [`changelog/bot.md`](changelog/bot.md) | `bot/vX.Y.Z` |
+| Telegram bot | [`changelog/bot.md`](changelog/bot.md) | `bot/vX.Y.Z` |
 | Web Analyzer | [`changelog/webapp.md`](changelog/webapp.md) | `webapp/vX.Y.Z` |
 | Website | [`changelog/website.md`](changelog/website.md) | `site/vX.Y.Z` |
 | Widget | [`changelog/widget.md`](changelog/widget.md) | `widget/vX.Y.Z` |
 | DiDo terminal | [`changelog/dido.md`](changelog/dido.md) | `dido/vX.Y.Z` |
 | DiDo backend | [`changelog/dido-backend.md`](changelog/dido-backend.md) | `dido-backend/vX.Y.Z` |
 
-Two further numbers in [`versions.json`](versions.json) matter to integrators:
+One further number in [`versions.json`](versions.json) matters to integrators:
 
 - **`engine_version`**: the analysis contract. When it moves, scores for the
-  same input may change. Every API response and widget result carries it.
-- **`api_schema_version`**: the shape of the API response. Parse against it.
+  same input may change. Every widget result carries it.
 
 ## Contributing and support
 
 This repository is published from our release pipeline, so pull requests cannot
-be merged here. **Issues are welcome**: open one for integration questions, bugs
+be merged here. **Issues are welcome**: open one for questions, bugs
 or ideas, or reach us through [digitaldon.net](https://digitaldon.net).
 
 ## Disclaimer
