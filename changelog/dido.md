@@ -3,6 +3,14 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.107.0] - 2026-12-11
+
+- On laptop screens the DiDo home now shows the same three columns as a big
+  screen: your watchlist, what changed and what you opened on the left, your
+  wallet on the right, with the board in the middle.
+- The side cards stay tidy on small and short screens: long lists scroll
+  inside their card, and the wallet always shows its holdings and its links.
+
 ## [0.106.0] - 2026-12-11
 
 - DiDo now counts which features are used and which tokens are opened, under
