@@ -3,6 +3,10 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.44.0] - 2026-12-11
+
+- DiDo now counts its visitors, anonymously: a random id kept in your browser (no cookie), with no IP address or wallet stored, and nothing counted when your browser sends Global Privacy Control or Do Not Track.
+
 ## [0.43.1] - 2026-12-10
 
 - Trade monitoring is more precise: trades that were never really sent no

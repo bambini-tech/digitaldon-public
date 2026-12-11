@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.105.0] - 2026-12-11
+
+- DiDo now counts its visitors, anonymously: a random id kept in your browser (no cookie), with only a coarse device type, where you came from, your time zone and your language. No IP address or wallet is stored, and nothing is counted when your browser sends Global Privacy Control or Do Not Track.
+
 ## [0.104.0] - 2026-12-11
 
 - On a phone, a scanned token now opens on its holder map, with the chart as a sheet at the bottom: tap or pull it up for half or the whole screen, tap the map to lower it.
