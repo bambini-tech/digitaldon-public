@@ -3,6 +3,13 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.45.1] - 2026-12-11
+
+- Signing in to DiDo can no longer be blocked by someone requesting sign-in
+  codes for your wallet's address.
+- Browsers always reach DiDo's server over HTTPS, and its public status answer
+  shows only that it is up and its version.
+
 ## [0.45.0] - 2026-12-11
 
 - DiDo's own statistics now cover which features are used and which tokens
