@@ -3,6 +3,13 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.45.0] - 2026-12-11
+
+- DiDo's own statistics now cover which features are used and which tokens
+  are opened, tied only to the same anonymous browser id as the visitor count:
+  no wallet, no amounts, nothing sent under Global Privacy Control or Do Not
+  Track.
+
 ## [0.44.0] - 2026-12-11
 
 - DiDo now counts its visitors, anonymously: a random id kept in your browser (no cookie), with no IP address or wallet stored, and nothing counted when your browser sends Global Privacy Control or Do Not Track.
