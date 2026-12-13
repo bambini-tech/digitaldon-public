@@ -3,6 +3,10 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.47.0] - 2026-12-13
+
+- Sell a token on an EVM network and get paid in USDC on Solana, or sell a Solana token and get paid in an EVM network's dollar stable, in one step. The wallet that is paid signs in first, so a payout only ever goes to your own wallet.
+
 ## [0.46.0] - 2026-12-13
 
 - Cross-chain buys paid with a Solana token now go through on long swap routes that were refused before as "no way to trade this" (for example BioLLM buying AUTONOMO on Robinhood Chain).
