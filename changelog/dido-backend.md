@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.48.0] - 2026-12-13
+
+- Solana buys and sales no longer depend on a single routing service: when one is busy, another quotes the trade, with every safety check unchanged.
+- When a trade cannot be quoted because a service is busy or unreachable, the message now says which step did not answer.
+
 ## [0.47.0] - 2026-12-13
 
 - Sell a token on an EVM network and get paid in USDC on Solana, or sell a Solana token and get paid in an EVM network's dollar stable, in one step. The wallet that is paid signs in first, so a payout only ever goes to your own wallet.

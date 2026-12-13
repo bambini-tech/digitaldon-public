@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.109.0] - 2026-12-13
+
+- Solana buys and sales keep working when one routing service is busy; DiDo checks every such trade itself before you sign.
+- When a trade cannot be quoted because a service is busy or unreachable, the trade sheet now says which step did not answer.
+
 ## [0.108.0] - 2026-12-13
 
 - Selling can now pay out across Solana and EVM networks: sell an EVM token for USDC in your Solana wallet, or a Solana token for dollars in your EVM wallet. The sheet names the wallet that is paid, and that wallet signs in first.
