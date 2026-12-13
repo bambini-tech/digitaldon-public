@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.107.1] - 2026-12-13
+
+- Cross-chain buys paid with a Solana token now go through on long swap routes that were refused before, and a quote is given a little longer when a service is slow to answer.
+
 ## [0.107.0] - 2026-12-11
 
 - On laptop screens the DiDo home now shows the same three columns as a big

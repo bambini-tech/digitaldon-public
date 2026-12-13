@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.46.0] - 2026-12-13
+
+- Cross-chain buys paid with a Solana token now go through on long swap routes that were refused before as "no way to trade this" (for example BioLLM buying AUTONOMO on Robinhood Chain).
+- A cross-chain buy is no longer refused when a routing service or a chain does not answer for a moment: DiDo asks once more before saying so.
+
 ## [0.45.1] - 2026-12-11
 
 - Signing in to DiDo can no longer be blocked by someone requesting sign-in
