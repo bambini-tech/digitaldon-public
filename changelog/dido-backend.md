@@ -3,6 +3,10 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.48.2] - 2026-12-13
+
+- Solana quotes no longer fail when the network node answering is a moment behind.
+
 ## [0.48.1] - 2026-12-13
 
 - Solana buys and sales have a second route: when the main router cannot be reached, another one quotes the trade, under the same checks.
