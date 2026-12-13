@@ -3,6 +3,10 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.48.1] - 2026-12-13
+
+- Solana buys and sales have a second route: when the main router cannot be reached, another one quotes the trade, under the same checks.
+
 ## [0.48.0] - 2026-12-13
 
 - Solana buys and sales no longer depend on a single routing service: when one is busy, another quotes the trade, with every safety check unchanged.

@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.109.1] - 2026-12-13
+
+- Solana buys and sales have a second route when the main router cannot be reached.
+
 ## [0.109.0] - 2026-12-13
 
 - Solana buys and sales keep working when one routing service is busy; DiDo checks every such trade itself before you sign.
