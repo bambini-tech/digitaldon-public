@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.109.2] - 2026-12-14
+
+- Pinch-zooming the home field is smooth: the field stays under your fingers and no longer jumps when you lift one.
+
 ## [0.109.1] - 2026-12-13
 
 - Solana buys and sales have a second route when the main router cannot be reached.
