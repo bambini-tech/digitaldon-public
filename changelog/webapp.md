@@ -3,6 +3,10 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.13.2] - 2026-12-16
+
+- Internal changes only: the analyzer looks and behaves as before.
+
 ## [2.13.1] - 2026-12-09
 
 - Pinch-zooming the holder map on a phone or trackpad is smooth and

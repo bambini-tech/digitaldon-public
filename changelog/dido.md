@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.110.1] - 2026-12-16
+
+- In Lite, a token's holder map now appears already in place, without the bubbles popping in and settling, so opening a token is lighter on slower computers too.
+
 ## [0.110.0] - 2026-12-16
 
 - New: a performance switch on the right of DiDo's home bar: a small gauge with **Full** and **Lite**. **Lite** keeps every number, map and chart and the same layout, without the moving background, the glass blur and the animations, for older or lighter computers. **Full** is DiDo as before.

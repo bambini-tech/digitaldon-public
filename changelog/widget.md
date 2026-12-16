@@ -3,6 +3,10 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.11.6] - 2026-12-16
+
+- Internal changes only: the widget looks and behaves as before.
+
 ## [1.11.5] - 2026-12-10
 
 - Embed statistics are harder to skew: made-up sites cannot crowd out real
