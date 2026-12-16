@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.110.0] - 2026-12-16
+
+- New: a performance switch on the right of DiDo's home bar: a small gauge with **Full** and **Lite**. **Lite** keeps every number, map and chart and the same layout, without the moving background, the glass blur and the animations, for older or lighter computers. **Full** is DiDo as before.
+- Your pick is remembered on this device and applies at once, on every page.
+- With your system's reduced-motion setting on, DiDo's background and home field now hold still too.
+
 ## [0.109.2] - 2026-12-14
 
 - Pinch-zooming the home field is smooth: the field stays under your fingers and no longer jumps when you lift one.
