@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.112.0] - 2026-12-17
+
+- The highlighted picks on the discovery field now show their token's logo inside the bubble, so they stand out from the rest of the field.
+- The field reads as a map: faint lines mark +25 %, +50 % and +100 % of room to the sell level, and each pick sits left or right by its last hour (falling to rising).
+- Closing the "since you were here" pill over the field no longer clears the list: the full summary stays in the side panel until you mark it as seen there.
+
 ## [0.111.0] - 2026-12-16
 
 - DiDo now picks its display for your device: **Auto** is the new default. It runs the full look, and switches to Lite on its own, once, when your computer cannot keep up, with a note and a one-click way back.
