@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.111.0] - 2026-12-16
+
+- DiDo now picks its display for your device: **Auto** is the new default. It runs the full look, and switches to Lite on its own, once, when your computer cannot keep up, with a note and a one-click way back.
+- The display switch on the home now offers auto · full · lite. On a phone, tap the gauge to choose.
+- Switching between Full and Lite now fades softly, and you can switch back and forth as often as you like.
+
 ## [0.110.1] - 2026-12-16
 
 - In Lite, a token's holder map now appears already in place, without the bubbles popping in and settling, so opening a token is lighter on slower computers too.
