@@ -3,6 +3,15 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.5.0] - 2026-12-18
+
+- Four new posts on blog.digitaldon.net, each dated to the release it
+  tells: DiDo opening to everyone (10 December), DiDo's first build (18
+  September), the widget (6 September) and the Web Analyzer's first
+  release (5 July).
+- Every post now ends with links to the other build notes, and the front
+  page lists them all.
+
 ## [2.4.0] - 2026-12-18
 
 - New: blog.digitaldon.net, DigitalDon's build notes. The first post shows
