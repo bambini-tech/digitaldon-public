@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.115.0] - 2026-12-18
+
+- The HEY builder card no longer sits under the map's loading notice or behind an open wallet: it moves below the notice and beside the wallet on its own, and back when they close. Once you drag it somewhere, it stays where you put it.
+
 ## [0.114.0] - 2026-12-18
 
 - The HEY Research Lab builder card now also appears on Base, Ethereum, BNB Chain and Elysium tokens HEY tracks, besides Robinhood Chain.
