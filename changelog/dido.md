@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.113.0] - 2026-12-18
+
+- Robinhood Chain tokens tracked by HEY Research Lab now show a builder card on the left of the field: whether the project is shipping, its recent commits, ships and last release, in HEY's own words, with a link to the full evidence on HEY.
+- Open the card for the project's last eight weeks of building, its repository, latest release and recent ships, and whether it kept building through a price drawdown. Drag it anywhere like the chart; double-click its title to send it back.
+- The card is building evidence, not a rating, and it only appears when HEY has measured the project's activity.
+
 ## [0.112.0] - 2026-12-17
 
 - The highlighted picks on the discovery field now show their token's logo inside the bubble, so they stand out from the rest of the field.
