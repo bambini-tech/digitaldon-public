@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.114.0] - 2026-12-18
+
+- The HEY Research Lab builder card now also appears on Base, Ethereum, BNB Chain and Elysium tokens HEY tracks, besides Robinhood Chain.
+
 ## [0.113.0] - 2026-12-18
 
 - Robinhood Chain tokens tracked by HEY Research Lab now show a builder card on the left of the field: whether the project is shipping, its recent commits, ships and last release, in HEY's own words, with a link to the full evidence on HEY.
