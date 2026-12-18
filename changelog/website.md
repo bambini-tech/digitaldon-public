@@ -3,6 +3,13 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.4.0] - 2026-12-18
+
+- New: blog.digitaldon.net, DigitalDon's build notes. The first post shows
+  how ZUUM opens any Solana candle and names the wallets that moved it, and
+  how it was built, with live recordings and animated diagrams.
+- The link hub links the blog under "for builders".
+
 ## [2.3.9] - 2026-12-10
 
 - digitaldon.net can no longer be shown inside another site's frame, and
