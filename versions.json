@@ -11,8 +11,8 @@
       "changelog": "changelog/webapp.md"
     },
     "website": {
-      "version": "2.5.1",
-      "tag": "site/v2.5.1",
+      "version": "2.5.2",
+      "tag": "site/v2.5.2",
       "changelog": "changelog/website.md"
     },
     "widget": {
