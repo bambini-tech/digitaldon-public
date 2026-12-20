@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.116.1] - 2026-12-19
+
+- Your portfolio on DiDo's home is always ordered from the biggest holding
+  to the smallest.
+
 ## [0.116.0] - 2026-12-18
 
 - The HEY builder card now sits at the bottom left of the map, just above the zoom buttons, clear of the map's notices at the top. Opened, it grows upward; you can still drag it anywhere.

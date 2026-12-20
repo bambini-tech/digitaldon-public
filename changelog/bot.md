@@ -3,6 +3,11 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.169.2] - 2026-12-19
+
+- Wallet scans and DiDo's portfolio count USDC (and the other official
+  stablecoins) held on Solana again; they were missing from the total.
+
 ## [2.169.1] - 2026-12-10
 
 - NFT pictures in wallet scans load more reliably under load, and a broken
