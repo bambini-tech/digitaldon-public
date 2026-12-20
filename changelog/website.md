@@ -3,6 +3,11 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.6.1] - 2026-12-19
+
+- The ZUUM post's recordings are recorded again in high quality: sharp
+  text and smooth movement, without the blocky artifacts.
+
 ## [2.6.0] - 2026-12-19
 
 - The ZUUM post links the narrated walkthrough video, with the ZUUM
