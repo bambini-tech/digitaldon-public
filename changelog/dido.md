@@ -3,6 +3,12 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.119.2] - 2026-12-23
+
+- MetaMask could refuse trades on a network that DiDo had just added to it.
+  DiDo now asks MetaMask for the missing permission and carries on with your
+  trade.
+
 ## [0.119.1] - 2026-12-23
 
 - Selling on a network your wallet does not know yet: DiDo now offers to add
