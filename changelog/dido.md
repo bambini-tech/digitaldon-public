@@ -3,6 +3,13 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.119.0] - 2026-12-23
+
+- After a cross-chain buy you can sell right away with the gas that came with
+  it, on every network. Before, DiDo could ask for more gas than it had sent.
+- Cross-chain buys now bring $1 of gas for later sales, or a fifth of the buy
+  when it is under $5.
+
 ## [0.118.0] - 2026-12-23
 
 - DiDo is ready for trading on Ink: buys and sells there, and swaps in from
