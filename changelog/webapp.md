@@ -3,6 +3,10 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.14.0] - 2026-12-23
+
+- Tokens on Ink can be searched, scored and mapped in the Web Analyzer.
+
 ## [2.13.2] - 2026-12-16
 
 - Internal changes only: the analyzer looks and behaves as before.

@@ -147,7 +147,7 @@ container) and as a key in the `mount()` options object. The callbacks are
 
 | Option | Values | Default | What it does |
 |---|---|---|---|
-| `chain` | `solana` `ethereum` `base` `bsc` `robinhood` `arbitrum` `mantle` `arc` | — | Chain of the pinned token. `sol`, `eth`, `bnb`, `rh`, `arb`, `mnt` also work. A chain that has no pool for the address falls back to the deepest pool anywhere, so a wrong slug degrades to a right answer. |
+| `chain` | `solana` `ethereum` `base` `bsc` `robinhood` `arbitrum` `mantle` `arc` `elysium` `ink` | — | Chain of the pinned token. `sol`, `eth`, `bnb`, `rh`, `arb`, `mnt` also work. A chain that has no pool for the address falls back to the deepest pool anywhere, so a wrong slug degrades to a right answer. |
 | `address` | contract address | — | Pins a token. The card analyses it on load. |
 | `q` | ticker, name or address | — | Runs a search on load instead of pinning. A multi-chain hit shows a picker. |
 | `tools` | `analysis,holders` `analysis` `holders` | both | Which tools the card offers. `holders` alone fetches no candles at all. |
@@ -305,8 +305,8 @@ out and the default allows it.
 
 ## Supported chains
 
-Solana, Ethereum, Base, BNB Chain, Robinhood Chain, Arbitrum, Mantle and Arc —
-the same list the bot and the analyzer cover, from
+Solana, Ethereum, Base, BNB Chain, Robinhood Chain, Arbitrum, Mantle, Arc, Elysium and Ink —
+the same list the analyzer covers, from
 [Supported chains](../start/chains.md). A token on any other chain answers
 "no token found on a supported chain" rather than guessing.
 

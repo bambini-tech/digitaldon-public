@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.117.0] - 2026-12-23
+
+- Tokens on Ink open in DiDo: score, chart, trade levels, holder map and
+  wallet view.
+
 ## [0.116.1] - 2026-12-19
 
 - Your portfolio on DiDo's home is always ordered from the biggest holding

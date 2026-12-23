@@ -3,6 +3,12 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.170.0] - 2026-12-23
+
+- Ink is supported in Telegram: scans, scores, trade levels, holder maps and
+  wallet scans.
+- The API and the MCP tools take Ink tokens too (`chain: "ink"`).
+
 ## [2.169.2] - 2026-12-19
 
 - Wallet scans and DiDo's portfolio count USDC (and the other official

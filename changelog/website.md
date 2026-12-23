@@ -3,6 +3,10 @@
 Tags: `site/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.7.0] - 2026-12-23
+
+- Ink is listed as the tenth supported chain.
+
 ## [2.6.1] - 2026-12-19
 
 - The ZUUM post's recordings are recorded again in high quality: sharp
