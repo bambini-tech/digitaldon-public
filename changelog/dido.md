@@ -3,6 +3,14 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.119.1] - 2026-12-23
+
+- Selling on a network your wallet does not know yet: DiDo now offers to add
+  it in more wallets.
+- When your wallet stops a trade, DiDo says why, in the wallet's own words.
+- DiDo tells you before a buy when your wallet does not support that token's
+  network, so you don't buy something you can't sell from it.
+
 ## [0.119.0] - 2026-12-23
 
 - After a cross-chain buy you can sell right away with the gas that came with
