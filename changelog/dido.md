@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.118.0] - 2026-12-23
+
+- DiDo is ready for trading on Ink: buys and sells there, and swaps in from
+  other chains. It opens as soon as Ink is switched on.
+
 ## [0.117.0] - 2026-12-23
 
 - Tokens on Ink open in DiDo: score, chart, trade levels, holder map and

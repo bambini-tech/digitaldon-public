@@ -3,6 +3,10 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.50.0] - 2026-12-23
+
+- Internal changes only.
+
 ## [0.49.0] - 2026-12-23
 
 - Internal changes only.
