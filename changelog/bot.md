@@ -3,6 +3,10 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.171.0] - 2026-12-25
+
+- Internal changes only.
+
 ## [2.170.0] - 2026-12-23
 
 - Ink is supported in Telegram: scans, scores, trade levels, holder maps and
