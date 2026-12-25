@@ -3,6 +3,10 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.172.0] - 2026-12-25
+
+- Internal changes only.
+
 ## [2.171.0] - 2026-12-25
 
 - Internal changes only.
