@@ -3,6 +3,11 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.172.2] - 2026-12-25
+
+- Scans of very active wallets put far less load on the bot, with the same
+  results.
+
 ## [2.172.1] - 2026-12-25
 
 - Holder maps find more links between wallets on chains whose explorer is
