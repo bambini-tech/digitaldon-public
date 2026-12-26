@@ -3,6 +3,14 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.172.1] - 2026-12-25
+
+- Holder maps find more links between wallets on chains whose explorer is
+  still catching up, Robinhood Chain above all.
+- A wallet's profit and loss no longer misses sales the explorer had already
+  listed, and says so when some may still be missing.
+- An outage on one chain no longer slows scans on the others.
+
 ## [2.172.0] - 2026-12-25
 
 - Internal changes only.
