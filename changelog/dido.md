@@ -3,6 +3,10 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.120.0] - 2026-12-26
+
+- The holder map marks wallets seen trading through Fomo, on Solana and EVM chains, and a chip shows only those.
+
 ## [0.119.2] - 2026-12-23
 
 - MetaMask could refuse trades on a network that DiDo had just added to it.

@@ -3,6 +3,10 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.13.0] - 2026-12-26
+
+- The holder map marks wallets seen trading through Fomo, on Solana and EVM chains, and a chip shows only those.
+
 ## [1.12.0] - 2026-12-23
 
 - The widget supports tokens on Ink: `data-chain="ink"`.

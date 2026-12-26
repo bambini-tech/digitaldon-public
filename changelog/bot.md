@@ -3,6 +3,13 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.173.0] - 2026-12-26
+
+- Holder maps no longer group wallets only because they trade through the same
+  app or cross-chain service, so clusters and bubble risk are more accurate.
+- The web holder maps can mark wallets seen trading through Fomo, on Solana and
+  EVM chains.
+
 ## [2.172.2] - 2026-12-25
 
 - Scans of very active wallets put far less load on the bot, with the same
