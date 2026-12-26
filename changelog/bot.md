@@ -3,6 +3,10 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.176.1] - 2026-12-26
+
+- Internal changes only.
+
 ## [2.176.0] - 2026-12-26
 
 - Wallets that one and the same wallet funded through a bridging service can
