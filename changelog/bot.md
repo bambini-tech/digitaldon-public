@@ -3,6 +3,14 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.176.0] - 2026-12-26
+
+- Wallets that one and the same wallet funded through a bridging service can
+  now be shown as a cluster, even when the money arrived at different times and
+  from different addresses.
+- Wallets that merely used the same service at the same moment are no longer
+  grouped when the map can tell that different people paid.
+
 ## [2.175.0] - 2026-12-26
 
 - Internal changes only.
