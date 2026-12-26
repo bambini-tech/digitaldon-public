@@ -3,6 +3,11 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.173.1] - 2026-12-26
+
+- The Fomo tag on EVM chains now shows up reliably on busy tokens, where it
+  could be missing before.
+
 ## [2.173.0] - 2026-12-26
 
 - Holder maps no longer group wallets only because they trade through the same
