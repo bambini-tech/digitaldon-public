@@ -3,6 +3,10 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.174.0] - 2026-12-26
+
+- Internal changes only.
+
 ## [2.173.1] - 2026-12-26
 
 - The Fomo tag on EVM chains now shows up reliably on busy tokens, where it
