@@ -3,6 +3,10 @@
 Tags: `widget/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [1.15.0] - 2026-12-26
+
+- The holder map now marks Solana wallets seen trading through Pump's Terminal (formerly Padre), with their own card, clearly marked "not a cluster".
+
 ## [1.14.0] - 2026-12-26
 
 - The holder map now has a Fomo card under its clusters, clearly marked "not a cluster". Open it to see each wallet seen trading through Fomo and its share, and to light them up on the map.
