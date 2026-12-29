@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.125.0] - 2026-12-29
+
+- Post on X: your post now carries a short dido.surf link that shows your card on its own.
+- A clear step before X opens tells you the card is copied and how to attach the full image.
+
 ## [0.124.0] - 2026-12-29
 
 - Share cards have layouts: put the chart on the left or the right, the data first, or everything in columns.

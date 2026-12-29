@@ -3,6 +3,11 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.20.0] - 2026-12-29
+
+- Post on X: your post now carries a short link that shows your card on its own and opens the scan.
+- A clear step before X opens tells you the card is copied and how to attach the full image.
+
 ## [2.19.0] - 2026-12-29
 
 - Share cards have layouts: put the chart on the left or the right, the data first, or everything in columns.

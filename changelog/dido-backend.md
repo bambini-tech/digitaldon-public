@@ -3,6 +3,11 @@
 Tags: `dido-backend/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.53.0] - 2026-12-29
+
+- Share cards from DiDo and the Web Analyzer can be posted with a short link
+  that shows the card.
+
 ## [0.52.1] - 2026-12-29
 
 - Internal upkeep for DiDo's new share cards.
