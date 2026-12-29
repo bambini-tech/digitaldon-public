@@ -3,6 +3,11 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.123.0] - 2026-12-29
+
+- Share any token as a card: a share button in the top bar opens a window where you pick the style, the content (score, chart, TA ranges, clusters, market, HEY builder data) and the format.
+- Post the card straight to X, save it, or copy the image or the link.
+
 ## [0.122.0] - 2026-12-26
 
 - The holder map now marks Solana wallets seen trading through Pump's Terminal (formerly Padre), with their own card, clearly marked "not a cluster".

@@ -3,6 +3,11 @@
 Tags: `webapp/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.18.0] - 2026-12-29
+
+- New share cards: pick a style, what the card shows (score, chart, TA ranges, clusters, market, HEY builder data) and a format, then post it on X, save it or copy it.
+- Cards now carry the token's logo and its own colours, in DiDo's look.
+
 ## [2.17.0] - 2026-12-26
 
 - The holder map now marks Solana wallets seen trading through Pump's Terminal (formerly Padre), with their own card, clearly marked "not a cluster".

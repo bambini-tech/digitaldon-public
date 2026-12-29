@@ -3,6 +3,10 @@
 Tags: `bot/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [2.178.0] - 2026-12-29
+
+- Share cards made in the Web Analyzer and DiDo can now show the token's logo.
+
 ## [2.177.0] - 2026-12-26
 
 - On EVM chains, three or more holders funded from the same exchange within a minute, each with the same uneven amount, can now show as one cluster. Sharing an exchange alone is still no link.

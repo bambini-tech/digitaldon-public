@@ -72,7 +72,15 @@ own digging.
 
 ### share intel — a card, or a link that previews as one
 
-**make card** draws the scan as an image for X. Any link to a scan — **copy
+**make card** opens a window with a live preview of the scan as an image. Pick a
+style (night water, day water, ink, paper), what it shows (score, chart, TA
+ranges, clusters, market, HEY builder data) and a format (wide, square, tall).
+**post on X** opens a post with the text and link ready: on a phone the card
+goes along through the share menu, on a computer it is copied and you paste it
+in. You can also save or copy the image. DiDo's **share** button opens the same
+window.
+
+Any link to a scan — **copy
 link**, or simply the address in your browser bar — shows up as the scan card
 itself wherever you paste it: X, Telegram, Discord, WhatsApp, Slack. Score,
 entry and target zones, chain, and the time it was scanned. Whoever taps it
