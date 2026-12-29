@@ -3,6 +3,15 @@
 Tags: `dido/vX.Y.Z`. Versioned independently of the other components; see `versions.json` for the current set.
 Each release lists what changed for users and integrators.
 
+## [0.124.0] - 2026-12-29
+
+- Share cards have layouts: put the chart on the left or the right, the data first, or everything in columns.
+- Drag the sections on the card to arrange them your own way. Your layout is remembered.
+
+## [0.123.1] - 2026-12-29
+
+- Share cards show liquidity as one clear dollar figure: the real side of the pool, such as its ETH.
+
 ## [0.123.0] - 2026-12-29
 
 - Share any token as a card: a share button in the top bar opens a window where you pick the style, the content (score, chart, TA ranges, clusters, market, HEY builder data) and the format.

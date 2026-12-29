@@ -77,7 +77,8 @@ style (night water, day water, ink, paper), what it shows (score, chart, TA
 ranges, clusters, market, HEY builder data) and a format (wide, square, tall).
 **post on X** opens a post with the text and link ready: on a phone the card
 goes along through the share menu, on a computer it is copied and you paste it
-in. You can also save or copy the image. DiDo's **share** button opens the same
+in. You can also save or copy the image.
+Pick a layout, or drag the sections on the card to arrange them yourself. DiDo's **share** button opens the same
 window.
 
 Any link to a scan — **copy

@@ -6,8 +6,8 @@
       "changelog": "changelog/bot.md"
     },
     "webapp": {
-      "version": "2.18.0",
-      "tag": "webapp/v2.18.0",
+      "version": "2.19.0",
+      "tag": "webapp/v2.19.0",
       "changelog": "changelog/webapp.md"
     },
     "website": {
@@ -21,8 +21,8 @@
       "changelog": "changelog/widget.md"
     },
     "dido": {
-      "version": "0.123.0",
-      "tag": "dido/v0.123.0",
+      "version": "0.124.0",
+      "tag": "dido/v0.124.0",
       "changelog": "changelog/dido.md"
     },
     "dido-backend": {
